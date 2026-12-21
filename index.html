@@ -1,299 +1,137 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PharmaRA | Prajwal R.</title>
-
+<meta name="description" content="PharmaRA is an independent educational platform for pharmaceutical regulatory affairs.">
+<title>PharmaRA | Learn • Comply • Innovate</title>
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  background: #f4f8fc;
-  color: #18334d;
-  line-height: 1.7;
-}
-
-header {
-  background: #073b68;
-  color: white;
-  padding: 22px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
-}
-
-.logo {
-  font-size: 27px;
-  font-weight: bold;
-  color: #32d0b5;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin: 8px;
-  font-size: 14px;
-}
-
-.hero {
-  background: linear-gradient(120deg,#073b68,#087e91);
-  color: white;
-  text-align: center;
-  padding: 85px 20px;
-}
-
-.hero h1 {
-  font-size: 42px;
-  margin-bottom: 15px;
-}
-
-.hero p {
-  font-size: 18px;
-  margin: 10px;
-}
-
-.btn {
-  display: inline-block;
-  background: #32d0b5;
-  color: #073b68;
-  padding: 12px 25px;
-  margin-top: 20px;
-  border-radius: 7px;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-section {
-  padding: 55px 7%;
-}
-
-h2 {
-  text-align: center;
-  color: #073b68;
-  margin-bottom: 25px;
-  font-size: 29px;
-}
-
-.intro {
-  text-align: center;
-  max-width: 850px;
-  margin: auto;
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 20px;
-}
-
-.card {
-  background: white;
-  padding: 25px;
-  border-radius: 12px;
-  box-shadow: 0 3px 12px #00000012;
-  border-top: 4px solid #20b99f;
-}
-
-.card h3 {
-  color: #087e91;
-  margin-bottom: 10px;
-}
-
-.card a {
-  color: #087e91;
-  font-weight: bold;
-}
-
-.process {
-  background: #e9f4fa;
-}
-
-.contact {
-  background: white;
-  padding: 30px;
-  text-align: center;
-  border-radius: 12px;
-}
-
-footer {
-  background: #073b68;
-  color: white;
-  text-align: center;
-  padding: 28px;
-}
-
-footer p {
-  margin: 5px;
-}
-
-@media(max-width:600px) {
-  .hero h1 {font-size: 31px;}
-  nav {text-align: center;}
-  nav a {display: inline-block;}
-}
+:root{--navy:#10233f;--blue:#19466b;--teal:#12a895;--light:#f3f7fa;--ink:#26364a;--muted:#64748b;--line:#dce6ed}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--light);color:var(--ink);line-height:1.65}
+a{text-decoration:none;color:inherit}
+header{background:var(--navy);color:#fff;padding:15px 6%;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:10}
+.brand{display:flex;align-items:center;gap:10px}.logo{background:var(--teal);border-radius:12px;padding:8px 12px;font-weight:bold;font-size:20px}
+.brand h2{font-size:22px}.brand small{display:block;color:#b9d4e5;font-size:10px;letter-spacing:1px}
+nav{display:flex;gap:13px;flex-wrap:wrap}nav a{font-size:12px;font-weight:bold;color:#e7f0f7}nav a:hover{color:#62e3cf}
+.hero{background:linear-gradient(125deg,var(--navy),var(--blue));color:white;padding:78px 7%}.hero-inner{max-width:850px}
+.tag{display:inline-block;background:#15525a;color:#82edda;border-radius:25px;padding:5px 13px;font-size:11px;font-weight:bold;letter-spacing:1px;margin-bottom:18px}
+.hero h1{font-size:clamp(34px,6vw,55px);line-height:1.18;margin-bottom:18px}.hero h1 span{color:#59dfca}
+.hero p{max-width:690px;color:#d7e6f0;font-size:17px;margin-bottom:23px}
+.btn{display:inline-block;background:var(--teal);color:white;padding:11px 18px;border-radius:7px;font-weight:bold;font-size:13px;margin:4px 6px 4px 0}.btn.outline{background:transparent;border:1px solid #b7d0df}
+section{padding:58px 7%;scroll-margin-top:90px}.white{background:white}.alt{background:#eaf1f5}
+.heading{text-align:center;margin:0 auto 30px;max-width:760px}.heading h2{color:var(--navy);font-size:28px;margin-bottom:6px}.heading p{color:var(--muted)}
+.about{max-width:900px;text-align:center;margin:auto}.about p{margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:17px}
+.card{background:white;border:1px solid var(--line);border-radius:12px;padding:21px;box-shadow:0 5px 16px #10233f0b}.card .ico{font-size:27px;margin-bottom:7px}.card h3{color:var(--navy);font-size:18px;margin-bottom:7px}.card p{font-size:14px;color:var(--muted);margin-bottom:10px}.card a{color:#078b7d;font-weight:bold;font-size:13px}
+.pathway{background:var(--navy);color:white}.pathway .heading h2{color:white}.pathway .heading p{color:#c9d9e5}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:12px}.step{border:1px solid #46627c;background:#ffffff0a;border-radius:10px;padding:17px 10px;text-align:center}.step b{display:block;color:#5ce1cc;font-size:23px}
+.search{width:100%;padding:13px;border:1px solid #bdcbd5;border-radius:8px;font-size:15px;margin-bottom:18px}
+.practicals{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:12px}.prac{background:#fff;border:1px solid var(--line);border-radius:10px;padding:15px}.prac small{color:#078e80;font-weight:bold}.prac h3{font-size:15px;color:var(--navy);margin:5px 0}.prac p{font-size:13px;color:var(--muted)}
+.pill{display:inline-block;background:#e1f6f2;color:#087d70;border-radius:20px;padding:3px 8px;font-size:11px;margin-top:7px}
+.resource{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px}.resource h3{color:var(--navy);font-size:17px}.resource p{font-size:13px;color:var(--muted);margin:7px 0}
+.contact{text-align:center;background:#eaf1f5}.contact p{margin:5px}
+footer{background:#0b192d;color:#d3e0e9;text-align:center;padding:28px 7%}footer strong{color:#58dfca}footer p{font-size:12px;margin:5px}footer .note{max-width:850px;margin:12px auto;color:#aebdca;font-size:11px}
+@media(max-width:650px){header{position:relative;padding:14px 5%}nav{gap:10px}nav a{font-size:11px}.hero{padding:58px 6%}section{padding:45px 6%}.heading h2{font-size:24px}}
 </style>
 </head>
-
 <body>
-
 <header>
-  <div class="logo">PharmaRA</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#authorities">Authorities</a>
-    <a href="#guidelines">Guidelines</a>
-    <a href="#contact">Contact</a>
-  </nav>
+ <div class="brand"><div class="logo">RA</div><div><h2>PharmaRA</h2><small>LEARN | COMPLY | INNOVATE</small></div></div>
+ <nav>
+  <a href="#home">Home</a><a href="#about">About</a><a href="#authorities">Authorities</a><a href="#ich">ICH</a><a href="#ctd">CTD/eCTD</a><a href="#quality">GMP & PV</a><a href="#practicals">Practical Lab</a><a href="#resources">Resources</a><a href="#careers">Careers</a><a href="#contact">Contact</a>
+ </nav>
 </header>
-
-<div class="hero" id="home">
-  <h1>Pharmaceutical Regulatory Affairs</h1>
-  <p>Learn | Comply | Innovate</p>
-  <p>Your learning destination for global pharmaceutical regulations.</p>
-  <a class="btn" href="#authorities">Explore Regulatory Affairs</a>
-</div>
-
-<section id="about">
-  <h2>About PharmaRA</h2>
-  <div class="intro">
-    <p>
-      Welcome to PharmaRA, an educational platform developed by
-      Prajwal R. as part of the M.Pharm Regulatory Affairs learning journey.
-      This website provides information about pharmaceutical regulations,
-      drug approval procedures, regulatory submissions and global guidelines.
-    </p>
-  </div>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+ <span class="tag">PHARMACEUTICAL REGULATORY AFFAIRS</span>
+ <h1>Explore the World of <span>Regulatory Affairs</span></h1>
+ <p>Your learning destination for pharmaceutical regulations, global regulatory authorities, drug approvals, quality systems and practical regulatory knowledge.</p>
+ <a class="btn" href="#authorities">Explore Authorities</a><a class="btn outline" href="#practicals">Explore Practical Lab</a>
+</div></section>
+<section class="white" id="about"><div class="heading"><h2>About PharmaRA</h2><p>Learn pharmaceutical regulations with clarity and confidence.</p></div>
+<div class="about"><p>PharmaRA is an independent educational platform created by Prajwal R., an M.Pharm Regulatory Affairs student. It aims to make pharmaceutical regulatory knowledge accessible to pharmacy students, graduates and professionals.</p><p>Explore international regulatory requirements, drug development and approval, regulatory submissions, pharmaceutical quality systems and pharmacovigilance.</p><p><b>Our motto: Learn | Comply | Innovate.</b></p></div></section>
+<section id="authorities"><div class="heading"><h2>Global Regulatory Authorities</h2><p>Explore important regulatory authorities and their official resources.</p></div><div class="grid">
+ <article class="card"><div class="ico">🇺🇸</div><h3>US FDA</h3><p>United States Food and Drug Administration. Explore drug development, review and approval pathways.</p><a href="https://www.fda.gov/drugs" target="_blank" rel="noopener noreferrer">Official FDA website →</a></article>
+ <article class="card"><div class="ico">🇮🇳</div><h3>CDSCO</h3><p>Central Drugs Standard Control Organisation, India's national drug regulatory authority.</p><a href="https://cdsco.gov.in/" target="_blank" rel="noopener noreferrer">Official CDSCO website →</a></article>
+ <article class="card"><div class="ico">🇪🇺</div><h3>EMA</h3><p>European Medicines Agency. Learn about European medicines regulation and authorization.</p><a href="https://www.ema.europa.eu/" target="_blank" rel="noopener noreferrer">Official EMA website →</a></article>
+ <article class="card"><div class="ico">🇯🇵</div><h3>PMDA</h3><p>Japan's Pharmaceuticals and Medical Devices Agency. Explore Japanese regulatory systems.</p><a href="https://www.pmda.go.jp/english/" target="_blank" rel="noopener noreferrer">Official PMDA website →</a></article>
+</div></section>
+<section class="alt" id="ich"><div class="heading"><h2>ICH Guidelines</h2><p>Harmonized technical requirements for pharmaceutical development and registration.</p></div><div class="grid">
+ <article class="card"><div class="ico">🧪</div><h3>Quality – Q</h3><p>Pharmaceutical quality, stability, impurities, GMP and quality risk management.</p></article>
+ <article class="card"><div class="ico">🛡️</div><h3>Safety – S</h3><p>Nonclinical safety studies, toxicology and safety assessment requirements.</p></article>
+ <article class="card"><div class="ico">💊</div><h3>Efficacy – E</h3><p>Clinical trials, good clinical practice, clinical safety and efficacy requirements.</p></article>
+ <article class="card"><div class="ico">📚</div><h3>Multidisciplinary – M</h3><p>CTD, eCTD, MedDRA and other multidisciplinary technical standards.</p></article>
+</div><p style="text-align:center;margin-top:22px"><a class="btn" href="https://www.ich.org/page/ich-guidelines" target="_blank" rel="noopener noreferrer">Official ICH Guidelines →</a></p></section>
+<section id="ctd"><div class="heading"><h2>CTD & eCTD Learning Centre</h2><p>Understand the Common Technical Document and electronic regulatory submissions.</p></div><div class="grid">
+ <article class="card"><h3>Module 1</h3><p>Regional administrative information and documents.</p></article>
+ <article class="card"><h3>Module 2</h3><p>CTD summaries, quality overall summary, nonclinical and clinical overviews.</p></article>
+ <article class="card"><h3>Module 3</h3><p>Quality information, drug substance and drug product documentation.</p></article>
+ <article class="card"><h3>Module 4</h3><p>Nonclinical study reports and supporting data.</p></article>
+ <article class="card"><h3>Module 5</h3><p>Clinical study reports and clinical evidence.</p></article>
+ <article class="card"><h3>eCTD</h3><p>Electronic submission structure, lifecycle management and technical validation.</p></article>
+</div><p style="text-align:center;margin-top:22px"><a class="btn" href="https://www.ich.org/page/ctd" target="_blank" rel="noopener noreferrer">Official ICH CTD Resources →</a></p></section>
+<section class="pathway" id="approval"><div class="heading"><h2>Drug Approval Pathways</h2><p>Explore important US FDA drug submission and approval pathways.</p></div><div class="steps">
+ <div class="step"><b>IND</b>Investigational New Drug</div><div class="step"><b>NDA</b>New Drug Application</div><div class="step"><b>ANDA</b>Abbreviated New Drug Application</div><div class="step"><b>BLA</b>Biologics License Application</div><div class="step"><b>DMF</b>Drug Master File</div>
+</div><p style="text-align:center;color:#d5e5f1;font-size:13px;margin-top:20px">These are distinct submission types and documents; requirements depend on product and jurisdiction.</p><p style="text-align:center;margin-top:14px"><a class="btn" href="https://www.fda.gov/drugs/development-approval-process-drugs" target="_blank" rel="noopener noreferrer">FDA Drug Approval Resources →</a></p></section>
+<section id="quality"><div class="heading"><h2>GMP & Pharmacovigilance</h2><p>Learn pharmaceutical quality management and medicine safety monitoring.</p></div><div class="grid">
+ <article class="card"><div class="ico">🏭</div><h3>Good Manufacturing Practices</h3><p>GMP, documentation, validation, manufacturing controls and quality assurance.</p></article>
+ <article class="card"><div class="ico">📋</div><h3>CAPA & Change Control</h3><p>Corrective and preventive actions, deviations, investigations and change management.</p></article>
+ <article class="card"><div class="ico">💉</div><h3>Pharmacovigilance</h3><p>ADR reporting, signal detection, risk management and medicine safety monitoring.</p></article>
+ <article class="card"><div class="ico">🔍</div><h3>Quality Audits</h3><p>Audit preparation, compliance checklists and inspection readiness.</p></article>
+</div></section>
+<section class="alt" id="practicals"><div class="heading"><h2>PharmaRA Practical Lab</h2><p>M.Pharm Regulatory Affairs – Practical II (MRA 205P)</p></div>
+<div class="resource" style="margin-bottom:18px"><b>Learn by Doing</b><p>Explore the 22 practical topics from the syllabus. Each can be developed into a practical record with aim, objectives, requirements, procedure, regulatory references, checklist, result and viva questions.</p></div>
+<input class="search" id="practicalSearch" type="search" placeholder="Search practicals: CAPA, FDA, EMA, 510(k), ASEAN..." aria-label="Search practical topics">
+<div class="practicals" id="practicalList">
+ <article class="prac"><small>PRACTICAL 01</small><h3>Case Studies</h3><p>Regulatory Affairs case studies and analysis.</p><span class="pill">Case Studies</span></article>
+ <article class="prac"><small>PRACTICAL 02</small><h3>Change Management, Change Control and Deviations</h3><p>Documentation and management of pharmaceutical changes and deviations.</p><span class="pill">Quality Management</span></article>
+ <article class="prac"><small>PRACTICAL 03</small><h3>Corrective and Preventive Actions (CAPA)</h3><p>CAPA investigation, root cause analysis and effectiveness checks.</p><span class="pill">Quality Management</span></article>
+ <article class="prac"><small>PRACTICAL 04</small><h3>Raw Material Analysis Documentation</h3><p>Documentation of raw material analysis according to official monographs.</p><span class="pill">Documentation</span></article>
+ <article class="prac"><small>PRACTICAL 05</small><h3>Audit Checklists</h3><p>Preparation of audit checklists for various regulatory agencies.</p><span class="pill">Audits</span></article>
+ <article class="prac"><small>PRACTICAL 06</small><h3>FDA eCTD Submission</h3><p>Preparation of a US FDA submission using eCTD software.</p><span class="pill">eCTD</span></article>
+ <article class="prac"><small>PRACTICAL 07</small><h3>EMA eCTD Submission</h3><p>Preparation of a European Medicines Agency submission using eCTD software.</p><span class="pill">eCTD</span></article>
+ <article class="prac"><small>PRACTICAL 08</small><h3>MHRA eCTD Submission</h3><p>Preparation of a UK MHRA submission using eCTD software.</p><span class="pill">eCTD</span></article>
+ <article class="prac"><small>PRACTICAL 09</small><h3>Biologics License Application (BLA)</h3><p>Preparation and understanding of biologics license application requirements.</p><span class="pill">Biologics</span></article>
+ <article class="prac"><small>PRACTICAL 10</small><h3>Vaccine Product Approval</h3><p>Preparation of documents required for vaccine product approval.</p><span class="pill">Vaccines</span></article>
+ <article class="prac"><small>PRACTICAL 11</small><h3>Clinical Trial Application Comparison</h3><p>Comparison of clinical trial application requirements for the US, EU and India for biologics.</p><span class="pill">Clinical Trials</span></article>
+ <article class="prac"><small>PRACTICAL 12</small><h3>Blood and Blood Products Registration</h3><p>Preparation of a checklist for registration of blood and blood products.</p><span class="pill">Biologics</span></article>
+ <article class="prac"><small>PRACTICAL 13</small><h3>Five Emerging Markets – WHO</h3><p>Registration comparison in five emerging markets and market authorization checklist.</p><span class="pill">Global Markets</span></article>
+ <article class="prac"><small>PRACTICAL 14</small><h3>BRICS Markets</h3><p>Registration comparison and market authorization checklist for BRICS markets.</p><span class="pill">Global Markets</span></article>
+ <article class="prac"><small>PRACTICAL 15</small><h3>China and South Korea</h3><p>Registration requirements and market authorization checklist for China and South Korea.</p><span class="pill">Global Markets</span></article>
+ <article class="prac"><small>PRACTICAL 16</small><h3>ASEAN Markets</h3><p>Registration requirement comparison and market authorization checklist for ASEAN.</p><span class="pill">Global Markets</span></article>
+ <article class="prac"><small>PRACTICAL 17</small><h3>GCC Markets</h3><p>Registration requirements and market authorization checklist for GCC markets.</p><span class="pill">Global Markets</span></article>
+ <article class="prac"><small>PRACTICAL 18</small><h3>US 510(k) and PMA</h3><p>Preparation of checklists for 510(k) and Premarket Approval (PMA).</p><span class="pill">Medical Devices</span></article>
+ <article class="prac"><small>PRACTICAL 19</small><h3>CE Marking for Medical Devices</h3><p>Checklist for CE marking for various classes of medical devices in the EU.</p><span class="pill">Medical Devices</span></article>
+ <article class="prac"><small>PRACTICAL 20</small><h3>STED Application – Class III Devices</h3><p>Preparation and understanding of STED application requirements for Class III devices.</p><span class="pill">Medical Devices</span></article>
+ <article class="prac"><small>PRACTICAL 21</small><h3>Medical Device Facility Audit</h3><p>Preparation of an audit checklist for medical device facilities.</p><span class="pill">Medical Devices</span></article>
+ <article class="prac"><small>PRACTICAL 22</small><h3>Clinical Investigation Plan</h3><p>Preparation of a clinical investigation plan for medical devices.</p><span class="pill">Medical Devices</span></article>
+</div><p id="noResults" style="display:none;text-align:center;padding:18px;color:#64748b">No matching practical found. Try another keyword.</p>
 </section>
-
-<section id="authorities">
-  <h2>Global Regulatory Authorities</h2>
-  <div class="grid">
-
-    <div class="card">
-      <h3>US FDA</h3>
-      <p>United States Food and Drug Administration. Learn about drug approvals, IND, NDA, ANDA and GMP.</p>
-      <a href="https://www.fda.gov/" target="_blank">Official Website →</a>
-    </div>
-
-    <div class="card">
-      <h3>CDSCO</h3>
-      <p>Central Drugs Standard Control Organisation. Explore Indian drug regulations and approvals.</p>
-      <a href="https://cdsco.gov.in/" target="_blank">Official Website →</a>
-    </div>
-
-    <div class="card">
-      <h3>EMA</h3>
-      <p>European Medicines Agency. Learn about European pharmaceutical regulatory procedures.</p>
-      <a href="https://www.ema.europa.eu/" target="_blank">Official Website →</a>
-    </div>
-
-    <div class="card">
-      <h3>PMDA</h3>
-      <p>Pharmaceuticals and Medical Devices Agency of Japan.</p>
-      <a href="https://www.pmda.go.jp/english/" target="_blank">Official Website →</a>
-    </div>
-
-  </div>
-</section>
-
-<section id="guidelines">
-  <h2>ICH Guidelines</h2>
-  <div class="grid">
-
-    <div class="card">
-      <h3>ICH Quality (Q)</h3>
-      <p>Pharmaceutical quality, stability testing, validation and quality risk management.</p>
-    </div>
-
-    <div class="card">
-      <h3>ICH Safety (S)</h3>
-      <p>Non-clinical safety studies and toxicological assessment.</p>
-    </div>
-
-    <div class="card">
-      <h3>ICH Efficacy (E)</h3>
-      <p>Clinical trials, Good Clinical Practice and clinical safety and efficacy.</p>
-    </div>
-
-    <div class="card">
-      <h3>ICH Multidisciplinary (M)</h3>
-      <p>CTD, eCTD, MedDRA and other multidisciplinary guidelines.</p>
-    </div>
-
-  </div>
-  <p style="text-align:center;margin-top:25px">
-    <a href="https://www.ich.org/page/ich-guidelines" target="_blank">
-      Explore Official ICH Guidelines →
-    </a>
-  </p>
-</section>
-
-<section>
-  <h2>CTD and eCTD Submissions</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>CTD</h3>
-      <p>Common Technical Document: a harmonised format for pharmaceutical regulatory submissions.</p>
-    </div>
-    <div class="card">
-      <h3>eCTD</h3>
-      <p>Electronic Common Technical Document: electronic organisation and submission of regulatory dossiers.</p>
-    </div>
-    <div class="card">
-      <h3>Regulatory Dossiers</h3>
-      <p>Learn about Modules 1, 2, 3, 4 and 5 and their regulatory importance.</p>
-    </div>
-  </div>
-</section>
-
-<section class="process">
-  <h2>Drug Approval Process</h2>
-  <div class="grid">
-    <div class="card"><h3>01. Research</h3><p>Drug discovery and development.</p></div>
-    <div class="card"><h3>02. Preclinical</h3><p>Laboratory and animal safety studies.</p></div>
-    <div class="card"><h3>03. Clinical Trials</h3><p>Phase I, II, III and IV studies.</p></div>
-    <div class="card"><h3>04. Submission</h3><p>Preparation and submission of regulatory dossiers.</p></div>
-    <div class="card"><h3>05. Review</h3><p>Regulatory assessment and approval.</p></div>
-    <div class="card"><h3>06. Marketing</h3><p>Marketing authorisation and post-marketing surveillance.</p></div>
-  </div>
-</section>
-
-<section>
-  <h2>Other Important Topics</h2>
-  <div class="grid">
-    <div class="card"><h3>GMP</h3><p>Good Manufacturing Practices and pharmaceutical quality compliance.</p></div>
-    <div class="card"><h3>Pharmacovigilance</h3><p>Drug safety monitoring and adverse drug reaction reporting.</p></div>
-    <div class="card"><h3>Quality Assurance</h3><p>Quality systems, deviations, CAPA and change control.</p></div>
-    <div class="card"><h3>Drug Approval</h3><p>Global marketing authorisation and regulatory pathways.</p></div>
-  </div>
-</section>
-
-<section id="contact">
-  <h2>Contact</h2>
-  <div class="contact">
-    <h3>Prajwal R.</h3>
-    <p>M.Pharm – Regulatory Affairs</p>
-    <p>PharmaRA – Knowledge | Compliance | Innovation</p>
-    <p>Educational website for pharmaceutical regulatory learning.</p>
-  </div>
-</section>
-
-<footer>
-  <h3>PharmaRA by Prajwal R.</h3>
-  <p>Quality | Safety | Efficacy | Compliance</p>
-  <p>© 2026 PharmaRA. All Rights Reserved.</p>
-</footer>
-
+<section id="resources"><div class="heading"><h2>Study Resources & Downloads</h2><p>A growing collection of educational material for pharmacy and regulatory affairs learners.</p></div><div class="grid">
+ <article class="resource"><h3>📘 Regulatory Affairs Notes</h3><p>Study notes on regulatory requirements, guidelines and approval pathways.</p><span class="pill">Coming soon</span></article>
+ <article class="resource"><h3>📑 Regulatory Checklists</h3><p>Educational audit, submission and market authorization checklists.</p><span class="pill">Coming soon</span></article>
+ <article class="resource"><h3>📝 Practical Records</h3><p>MRA 205P practical learning material and viva preparation.</p><span class="pill">Coming soon</span></article>
+ <article class="resource"><h3>🎯 RA Quiz Centre</h3><p>Practice questions and knowledge checks for Regulatory Affairs students.</p><span class="pill">Coming soon</span></article>
+</div></section>
+<section class="alt" id="careers"><div class="heading"><h2>Regulatory Affairs Career Hub</h2><p>Prepare for a career in pharmaceutical regulatory affairs.</p></div><div class="grid">
+ <article class="card"><h3>💼 Career Preparation</h3><p>Learn about regulatory affairs roles, responsibilities and required skills.</p></article>
+ <article class="card"><h3>🎤 Interview Preparation</h3><p>Practice common regulatory affairs interview questions and answers.</p></article>
+ <article class="card"><h3>🎓 Internship Learning</h3><p>Explore internship preparation, professional skills and learning opportunities.</p></article>
+</div></section>
+<section class="contact" id="contact"><div class="heading"><h2>Connect with PharmaRA</h2><p>Learn, share knowledge and grow in pharmaceutical regulatory affairs.</p></div><p><b>Created by: Prajwal R.</b></p><p>M.Pharm – Regulatory Affairs</p><p>PharmaRA | Learn • Comply • Innovate</p><a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></section>
+</main>
+<footer><h2><strong>PharmaRA</strong></h2><p>Learn | Comply | Innovate</p><p>Educational platform for Pharmaceutical Regulatory Affairs.</p><p class="note">This is an independent educational resource and is not affiliated with or endorsed by CDSCO, US FDA, EMA, PMDA or ICH. Verify regulatory requirements using current official guidance and applicable legislation. Content is for educational purposes only.</p><p>© <span id="year"></span> PharmaRA by Prajwal R. All rights reserved.</p></footer>
+<script>
+const search=document.getElementById("practicalSearch");
+const cards=document.querySelectorAll(".prac");
+const noResults=document.getElementById("noResults");
+search.addEventListener("input",function(){
+ const q=this.value.toLowerCase().trim();let count=0;
+ cards.forEach(card=>{const show=card.textContent.toLowerCase().includes(q);card.style.display=show?"block":"none";if(show)count++;});
+ noResults.style.display=count?"none":"block";
+});
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
 </body>
 </html>
