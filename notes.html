@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PharmaRA | Regulatory Affairs Notes Library</title>
+<style>
+:root{--navy:#10243a;--teal:#12b8a6;--ink:#203044;--muted:#607184;--bg:#f3f7fa}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:16px/1.65 Arial,sans-serif;color:var(--ink)}
+header{background:linear-gradient(135deg,#10243a,#16445a);color:white;text-align:center;padding:28px 15px}
+header h1{margin:0;font-size:36px}header p{margin:5px;color:#c9e7e7;font-weight:bold;letter-spacing:1px}
+main{max-width:950px;margin:22px auto;padding:0 14px}.intro,.chapter{background:white;border-radius:13px;margin:14px 0;box-shadow:0 3px 14px #10243a0d}
+.intro{padding:18px}.intro h2{color:var(--navy);margin-top:0}.search{width:100%;padding:13px;border:1px solid #cbd6df;border-radius:9px;font-size:16px;margin:8px 0}
+button{background:var(--navy);color:white;border:0;border-radius:8px;padding:9px 13px;margin:3px;cursor:pointer}
+.chapter{border-left:5px solid var(--teal);overflow:hidden}.chapter summary{padding:15px 17px;cursor:pointer;font-weight:bold;color:var(--navy);font-size:18px;list-style:none}.chapter summary:after{content:"＋";float:right;color:#087f78}.chapter[open] summary:after{content:"−"}
+.content{padding:0 18px 18px}.content h3{color:#087f78;margin:16px 0 5px}.content ul,.content ol{padding-left:23px}.tag{display:inline-block;background:#e4f7f4;color:#087f78;border-radius:20px;padding:2px 9px;font-size:12px;font-weight:bold;margin:3px}
+.note{background:#eff6fa;border-left:3px solid #5a8eaa;padding:10px 12px;margin:12px 0}.small{font-size:13px;color:var(--muted)}a{color:#087f78}
+footer{text-align:center;padding:22px;color:var(--muted);font-size:13px}
+@media(max-width:600px){header h1{font-size:30px}.chapter summary{font-size:16px}}
+</style>
+</head>
+<body>
+<header><h1>PharmaRA</h1><p>LEARN | COMPLY | INNOVATE</p><div class="small" style="color:#d9eeee">Regulatory Affairs Notes Library · Founder &amp; Editor: Prajwal R.</div></header>
+<main>
+<section class="intro">
+<h2>M.Pharm – Regulatory Affairs</h2>
+<p>Study notes covering major regulatory authorities, ICH guidelines, dossier preparation, drug approval pathways, pharmaceutical quality systems and pharmacovigilance. Search for a topic and open a chapter to study.</p>
+<input id="search" class="search" type="search" placeholder="Search notes: CTD, CDSCO, GMP, NDA…" aria-label="Search notes">
+<button onclick="toggleAll(true)">Expand all</button><button onclick="toggleAll(false)">Collapse all</button>
+<p class="small">Educational material. Always verify current requirements against the applicable authority’s latest official legislation and guidance.</p>
+</section>
+
+<details class="chapter"><summary>1. Introduction to Regulatory Affairs</summary><div class="content">
+<span class="tag">Fundamentals</span>
+<h3>Definition and scope</h3><p>Regulatory Affairs (RA) is the function that supports the development, registration, approval, lifecycle management and compliant supply of regulated healthcare products. It connects scientific, quality, clinical, manufacturing and commercial teams with regulatory authorities.</p>
+<h3>Major responsibilities</h3><ul><li>Assess regulatory requirements and develop submission strategies.</li><li>Prepare, compile, review and maintain regulatory dossiers.</li><li>Coordinate responses to health-authority questions.</li><li>Manage variations, renewals, labeling updates and post-approval changes.</li><li>Track regulatory intelligence and maintain compliance throughout the product lifecycle.</li></ul>
+<h3>Important terms</h3><ul><li><b>Marketing Authorisation:</b> Permission from a competent authority to market a medicinal product in a defined jurisdiction.</li><li><b>Lifecycle management:</b> Regulatory control from development through post-approval changes and discontinuation.</li><li><b>Regulatory intelligence:</b> Collection and assessment of regulatory requirements, guidance and policy developments.</li></ul>
+<div class="note"><b>Exam point:</b> RA is not limited to obtaining approval; it also supports continued compliance after approval.</div>
+<h3>Practice questions</h3><ol><li>Define Regulatory Affairs and explain its scope.</li><li>List the major responsibilities of an RA professional.</li><li>Explain regulatory lifecycle management.</li></ol></div></details>
+
+<details class="chapter"><summary>2. CDSCO – Indian Regulatory Framework</summary><div class="content">
+<span class="tag">India</span><h3>Overview</h3><p>The Central Drugs Standard Control Organisation (CDSCO) is India’s national regulatory authority for matters assigned to the central government under the Drugs and Cosmetics Act, 1940 and Rules, 1945. The Drugs Controller General (India) (DCGI) heads CDSCO.</p>
+<h3>Key functions</h3><ul><li>Regulatory oversight of specified categories of drugs, including new drugs and clinical trials.</li><li>Coordination with State Drug Control Organisations.</li><li>Specified import-related regulatory functions and approvals.</li><li>Review of clinical-trial applications and permissions under applicable rules.</li><li>Regulatory functions relating to standards and product quality within its statutory remit.</li></ul>
+<h3>Important legislation</h3><ul><li>Drugs and Cosmetics Act, 1940 and Rules, 1945.</li><li>New Drugs and Clinical Trials Rules, 2019.</li><li>Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954.</li><li>Narcotic Drugs and Psychotropic Substances Act, 1985.</li><li>Drugs (Prices Control) Order, 2013; price-control functions include the National Pharmaceutical Pricing Authority (NPPA).</li></ul>
+<div class="note"><b>Remember:</b> CDSCO and State Drug Control Authorities have distinct but coordinated responsibilities. Not every manufacturing or sale licence is issued by CDSCO.</div>
+<h3>Practice questions</h3><ol><li>Explain the role and functions of CDSCO.</li><li>Write a note on the Drugs and Cosmetics Act, 1940.</li><li>Describe the role of State Licensing Authorities.</li></ol></div></details>
+
+<details class="chapter"><summary>3. US FDA – Drug Regulatory System</summary><div class="content">
+<span class="tag">United States</span><span class="tag">21 CFR</span><h3>Overview</h3><p>The US Food and Drug Administration (FDA) regulates drugs and specified biological products under federal law. The Center for Drug Evaluation and Research (CDER) reviews many drug applications; the Center for Biologics Evaluation and Research (CBER) regulates many biological products.</p>
+<h3>Common application types</h3><ul><li><b>IND:</b> Investigational New Drug application used to request authorisation to investigate a drug in humans, subject to applicable requirements.</li><li><b>NDA:</b> New Drug Application seeking approval to market a new drug product.</li><li><b>ANDA:</b> Abbreviated New Drug Application for a qualifying generic drug, meeting applicable requirements including bioequivalence where relevant.</li><li><b>BLA:</b> Biologics License Application for applicable biological products.</li></ul>
+<h3>Useful regulatory references</h3><ul><li>21 CFR Part 312 – Investigational New Drug Application.</li><li>21 CFR Part 314 – Applications for FDA approval to market a new drug.</li><li>21 CFR Parts 210 and 211 – Current Good Manufacturing Practice for finished pharmaceuticals.</li><li>21 CFR Part 11 – Electronic records and electronic signatures, where applicable.</li></ul>
+<div class="note"><b>Exam point:</b> IND supports clinical investigation; NDA seeks marketing approval; ANDA is the principal US pathway for qualifying generic drugs.</div>
+<h3>Practice questions</h3><ol><li>Differentiate IND, NDA and ANDA.</li><li>Explain the purpose of 21 CFR Parts 210 and 211.</li><li>Write a short note on CDER and CBER.</li></ol></div></details>
+
+<details class="chapter"><summary>4. EMA – European Regulatory Framework</summary><div class="content">
+<span class="tag">European Union</span><span class="tag">EudraLex</span><h3>Overview</h3><p>The European Medicines Agency (EMA) provides scientific evaluation, supervision and safety monitoring of medicines in the European Union. For centrally authorised medicines, the European Commission makes the formal authorisation decision. National competent authorities also have important roles in the EU regulatory network.</p>
+<h3>Marketing authorisation routes</h3><ul><li><b>Centralised procedure:</b> EMA scientific assessment followed by an EU-wide decision by the European Commission.</li><li><b>Decentralised procedure:</b> Used when seeking authorisation in several Member States at the same time for a medicine not yet authorised in the EU.</li><li><b>Mutual recognition procedure:</b> Extends an existing national authorisation to other Member States.</li><li><b>National procedure:</b> Authorisation in an individual Member State, where applicable.</li></ul>
+<h3>Key committees and resources</h3><ul><li>CHMP – Committee for Medicinal Products for Human Use.</li><li>PRAC – Pharmacovigilance Risk Assessment Committee.</li><li>CMDh – Coordination Group for Mutual Recognition and Decentralised Procedures – Human.</li><li>EudraLex – collection of EU pharmaceutical legislation and guidance.</li></ul>
+<div class="note"><b>Exam point:</b> EMA conducts scientific assessment for the centralised procedure; the European Commission adopts the legally binding decision.</div>
+<h3>Practice questions</h3><ol><li>Explain the functions of EMA.</li><li>Compare centralised and decentralised procedures.</li><li>Write a note on CHMP and PRAC.</li></ol></div></details>
+
+<details class="chapter"><summary>5. PMDA – Japanese Regulatory Framework</summary><div class="content">
+<span class="tag">Japan</span><span class="tag">MHLW</span><h3>Overview</h3><p>The Pharmaceuticals and Medical Devices Agency (PMDA) works with Japan’s Ministry of Health, Labour and Welfare (MHLW). PMDA performs scientific reviews, safety-related activities and consultations for pharmaceuticals and medical devices. MHLW holds important statutory and administrative decision-making responsibilities.</p>
+<h3>Key activities</h3><ul><li>Scientific review of applications for pharmaceuticals and medical devices.</li><li>Safety information collection and post-marketing safety activities.</li><li>Consultations with applicants during product development.</li><li>Support for relief services for adverse health effects within its responsibilities.</li></ul>
+<h3>Regulatory considerations</h3><p>Japan’s framework includes the Act on Securing Quality, Efficacy and Safety of Products Including Pharmaceuticals and Medical Devices, commonly called the PMD Act. Applicants should check current PMDA and MHLW requirements for the relevant product and application route.</p>
+<h3>Practice questions</h3><ol><li>Explain the role of PMDA and MHLW.</li><li>Write a note on Japan’s PMD Act.</li><li>Describe the major activities of PMDA.</li></ol></div></details>
+
+<details class="chapter"><summary>6. ICH Guidelines</summary><div class="content">
+<span class="tag">Harmonisation</span><h3>Overview</h3><p>The International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH) brings regulatory authorities and the pharmaceutical industry together to develop harmonised technical guidelines for medicines.</p>
+<h3>Four categories</h3><ul><li><b>Q – Quality:</b> Pharmaceutical development, quality risk management, stability and pharmaceutical quality systems.</li><li><b>S – Safety:</b> Nonclinical safety studies.</li><li><b>E – Efficacy:</b> Clinical study design, conduct, safety and reporting.</li><li><b>M – Multidisciplinary:</b> Cross-cutting topics such as CTD and MedDRA.</li></ul>
+<h3>Frequently studied guidelines</h3><ul><li>ICH Q1 – Stability testing of new drug substances and products.</li><li>ICH Q2 – Validation of analytical procedures.</li><li>ICH Q8 – Pharmaceutical development.</li><li>ICH Q9 – Quality risk management.</li><li>ICH Q10 – Pharmaceutical quality system.</li><li>ICH E6 – Good Clinical Practice.</li><li>ICH E8 – General considerations for clinical studies.</li><li>ICH M4 – Common Technical Document.</li></ul>
+<div class="note"><b>Study tip:</b> Learn each guideline’s objective, scope, key principles and practical application. Check the current revision on the official ICH website.</div>
+<h3>Practice questions</h3><ol><li>Explain the objectives and structure of ICH.</li><li>Discuss ICH Q8, Q9 and Q10.</li><li>Write a note on ICH E6 Good Clinical Practice.</li></ol></div></details>
+
+<details class="chapter"><summary>7. CTD and eCTD</summary><div class="content">
+<span class="tag">Dossier</span><span class="tag">ICH M4</span><h3>Common Technical Document</h3><p>The CTD is a harmonised format for organising quality, nonclinical and clinical information in a regulatory submission. It has five modules.</p>
+<h3>Five modules</h3><ul><li><b>Module 1:</b> Regional administrative information and prescribing information; content differs by region.</li><li><b>Module 2:</b> CTD summaries and overviews, including quality, nonclinical and clinical summaries.</li><li><b>Module 3:</b> Quality information on drug substance and drug product.</li><li><b>Module 4:</b> Nonclinical study reports.</li><li><b>Module 5:</b> Clinical study reports and related clinical information.</li></ul>
+<h3>eCTD</h3><p>The electronic Common Technical Document (eCTD) is the electronic standard for submitting and managing regulatory information. It supports lifecycle management through sequences and defined technical specifications. Validation may cover structure, metadata, hyperlinks, file formats and technical compliance.</p>
+<div class="note"><b>Important:</b> Module 1 is region-specific; Modules 2–5 follow the harmonised CTD structure. Confirm the current regional eCTD specification and validation criteria.</div>
+<h3>Practice questions</h3><ol><li>Describe the five modules of CTD.</li><li>Differentiate CTD and eCTD.</li><li>Explain the role of Module 3.</li></ol></div></details>
+
+<details class="chapter"><summary>8. IND, NDA, ANDA and BLA</summary><div class="content">
+<span class="tag">US FDA pathways</span><h3>IND</h3><p>An IND contains information needed for FDA review of a proposed clinical investigation, including relevant pharmacology and toxicology data, manufacturing information and clinical protocols. Applicable clinical-trial and informed-consent requirements must also be met.</p>
+<h3>NDA</h3><p>An NDA seeks approval to market a new drug. It includes evidence and information supporting safety and effectiveness, product quality, proposed labeling and other required elements.</p>
+<h3>ANDA</h3><p>An ANDA is used for a qualifying generic drug. The applicant generally demonstrates that the proposed product meets applicable requirements for sameness, quality and bioequivalence, with permitted differences as defined by law and FDA requirements.</p>
+<h3>BLA</h3><p>A BLA seeks a licence for an applicable biological product and includes evidence addressing safety, purity and potency, together with manufacturing and other required information.</p>
+<div class="note"><b>Remember:</b> These are US regulatory application types. Do not assume the same application names apply in every country.</div>
+<h3>Practice questions</h3><ol><li>Compare NDA and ANDA.</li><li>List major information included in an IND.</li><li>What is a BLA?</li></ol></div></details>
+
+<details class="chapter"><summary>9. GMP and Quality Assurance</summary><div class="content">
+<span class="tag">Quality systems</span><span class="tag">ICH Q10</span><h3>Good Manufacturing Practice</h3><p>GMP is the part of quality management that helps ensure products are consistently produced and controlled according to quality standards appropriate to their intended use and applicable regulatory requirements.</p>
+<h3>Core GMP elements</h3><ul><li>Qualified personnel, training and defined responsibilities.</li><li>Suitable premises, equipment and maintenance.</li><li>Documented procedures and controlled records.</li><li>Material control, production controls and in-process checks.</li><li>Quality-control testing and batch disposition.</li><li>Deviation management, investigations and CAPA.</li><li>Change control, validation and self-inspection.</li><li>Complaints, recalls and product quality review.</li></ul>
+<h3>QA vs QC</h3><p><b>Quality Assurance (QA)</b> is the broader planned and systematic approach that provides confidence in quality. <b>Quality Control (QC)</b> focuses on sampling, specifications, testing and related procedures used to determine whether materials and products meet requirements.</p>
+<h3>CAPA</h3><p>Corrective action addresses the cause of a detected nonconformity or other undesirable situation. Preventive action addresses the cause of a potential nonconformity or other potential undesirable situation. Effective CAPA includes investigation, root-cause analysis, action implementation and effectiveness checks.</p>
+<div class="note"><b>Exam point:</b> Documentation is fundamental to GMP. Records provide evidence that activities were performed and reviewed as required.</div>
+<h3>Practice questions</h3><ol><li>Explain the principles of GMP.</li><li>Differentiate QA and QC.</li><li>Describe the CAPA process.</li></ol></div></details>
+
+<details class="chapter"><summary>10. Pharmacovigilance</summary><div class="content">
+<span class="tag">Drug safety</span><span class="tag">ICH E2</span><h3>Definition</h3><p>Pharmacovigilance is the science and activities relating to the detection, assessment, understanding and prevention of adverse effects or any other drug-related problem.</p>
+<h3>Key concepts</h3><ul><li><b>Adverse event (AE):</b> An untoward medical occurrence in a patient or clinical-trial participant administered a medicinal product; a causal relationship is not necessarily established.</li><li><b>Adverse drug reaction (ADR):</b> A noxious and unintended response to a medicinal product for which a causal relationship is at least a reasonable possibility, according to the applicable definition.</li><li><b>Signal:</b> Information suggesting a new potentially causal association, or a new aspect of a known association, that warrants further investigation.</li><li><b>Risk management:</b> Activities to identify, characterise, prevent or minimise risks and assess effectiveness.</li></ul>
+<h3>Important systems and references</h3><ul><li>WHO Programme for International Drug Monitoring.</li><li>India’s Pharmacovigilance Programme of India (PvPI).</li><li>EU EudraVigilance system.</li><li>ICH E2 guideline series for clinical safety data management and pharmacovigilance topics.</li><li>MedDRA – standardised medical terminology used for regulatory activities.</li></ul>
+<h3>Basic safety-reporting workflow</h3><ol><li>Receive and document the safety report.</li><li>Check minimum case information and assess report validity.</li><li>Follow up for missing or clinically relevant information.</li><li>Code and assess the case using applicable procedures.</li><li>Evaluate seriousness, expectedness and reportability according to relevant rules.</li><li>Submit within applicable timelines and retain records.</li></ol>
+<div class="note"><b>Important:</b> Reporting timelines and case criteria vary by jurisdiction, product type and report category. Use current applicable regulations and guidance.</div>
+<h3>Practice questions</h3><ol><li>Define pharmacovigilance and explain its objectives.</li><li>Differentiate an adverse event and an adverse drug reaction.</li><li>Write a note on PvPI and EudraVigilance.</li></ol></div></details>
+
+<section class="intro"><h2>Official resources</h2><ul>
+<li><a href="https://www.cdsco.gov.in/" target="_blank" rel="noopener">CDSCO – India</a></li>
+<li><a href="https://www.fda.gov/" target="_blank" rel="noopener">US FDA</a></li>
+<li><a href="https://www.ema.europa.eu/" target="_blank" rel="noopener">European Medicines Agency</a></li>
+<li><a href="https://www.pmda.go.jp/english/" target="_blank" rel="noopener">PMDA – Japan</a></li>
+<li><a href="https://www.ich.org/" target="_blank" rel="noopener">ICH guidelines</a></li>
+<li><a href="https://www.who.int/teams/regulation-prequalification/regulation-and-safety/pharmacovigilance" target="_blank" rel="noopener">WHO – Pharmacovigilance</a></li>
+</ul><p class="small">PharmaRA learning resource. This page is for educational purposes and is not a substitute for legislation, official guidance or professional regulatory review.</p></section>
+</main>
+<footer>© PharmaRA · LEARN | COMPLY | INNOVATE</footer>
+<script>
+const chapters=[...document.querySelectorAll('.chapter')];
+function toggleAll(open){chapters.forEach(x=>x.open=open)}
+document.getElementById('search').addEventListener('input',function(){const q=this.value.trim().toLowerCase();chapters.forEach(d=>{const ok=d.innerText.toLowerCase().includes(q);d.style.display=ok?'':'none';if(q&&ok)d.open=true;});});
+</script>
+</body></html>
