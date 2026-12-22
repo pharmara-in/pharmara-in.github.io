@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PharmaRA | Checklist Centre</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f1f5f9;color:#172b42}
+header{background:linear-gradient(135deg,#10243a,#087f83);color:white;padding:28px 18px;text-align:center}
+header h1{margin:8px 0;font-size:28px}
+header p{margin:8px 0;color:#dbeafe}
+.tag{color:#65e4d2;letter-spacing:3px;font-size:12px}
+nav{background:white;padding:12px;display:flex;gap:9px;overflow-x:auto}
+nav a{white-space:nowrap;text-decoration:none;background:#e8eef5;color:#10243a;padding:10px 14px;border-radius:8px;font-size:13px;font-weight:bold}
+main{max-width:1000px;margin:auto;padding:18px}
+.hero,.card,.stat{background:white;border:1px solid #e0e7ef;border-radius:12px;padding:18px;margin-bottom:16px}
+.hero h2{margin-top:0;color:#10243a}
+.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}
+input[type=search]{flex:1;min-width:190px;padding:12px;border:1px solid #cbd5e1;border-radius:8px}
+button{border:0;border-radius:8px;padding:11px 15px;background:#087f83;color:white;font-weight:bold;cursor:pointer}
+.secondary{background:#e2e8f0;color:#24364a}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.stat strong{display:block;font-size:25px;color:#087f83}
+.stat span{font-size:12px;color:#64748b}
+.card h2{font-size:18px;color:#10243a;margin-top:0}
+.subtitle{font-size:12px;color:#64748b;margin:4px 0 12px}
+.progress{height:9px;background:#e2e8f0;border-radius:9px;overflow:hidden;margin:12px 0}
+.fill{height:100%;width:0;background:#12a895}
+.count{font-size:12px;color:#64748b}
+.item{display:flex;gap:10px;padding:11px 0;border-top:1px solid #edf1f5}
+.item input{width:18px;height:18px;flex:none;accent-color:#087f83}
+.item label{flex:1}
+.item small{display:block;color:#64748b;font-size:12px;margin-top:4px}
+.note{background:#fff8e6;border-left:4px solid #d99a25;padding:13px;border-radius:6px;margin-top:12px}
+footer{text-align:center;color:#64748b;padding:25px;font-size:12px}
+@media(max-width:550px){.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="tag">LEARN | COMPLY | INNOVATE</div>
+<h1>PharmaRA Checklist Centre</h1>
+<p>Practical regulatory and pharmaceutical quality learning tools.</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="notes.html">RA Notes</a>
+<a href="practicals%20(2).html">Practicals</a>
+<a href="#gmp">GMP</a>
+<a href="#dossier">Dossier</a>
+<a href="#pv">Pharmacovigilance</a>
+</nav>
+
+<main>
+
+<section class="hero">
+<h2>Regulatory Compliance Learning Dashboard</h2>
+<p>Use these educational checklists to understand pharmaceutical quality systems, regulatory submissions and compliance activities.</p>
+<div class="toolbar">
+<input type="search" id="search" placeholder="Search checklist topics..." oninput="filterItems()">
+<button onclick="resetAll()" class="secondary">Reset all</button>
+</div>
+</section>
+
+<section class="stats">
+<div class="stat"><strong id="total">24</strong><span>Total topics</span></div>
+<div class="stat"><strong id="done">0</strong><span>Completed</span></div>
+<div class="stat"><strong id="remaining">24</strong><span>Remaining</span></div>
+<div class="stat"><strong id="percent">0%</strong><span>Progress</span></div>
+</section>
+
+<div class="progress"><div class="fill" id="fill"></div></div>
+
+<section class="card" id="gmp">
+<h2>✅ 1. GMP Compliance Checklist</h2>
+<p class="subtitle">Good Manufacturing Practices – pharmaceutical quality system</p>
+<div id="gmp-items"></div>
+</section>
+
+<section class="card" id="dossier">
+<h2>📁 2. Regulatory Dossier Checklist</h2>
+<p class="subtitle">CTD/eCTD submission preparation</p>
+<div id="dossier-items"></div>
+</section>
+
+<section class="card" id="pv">
+<h2>💊 3. Pharmacovigilance Checklist</h2>
+<p class="subtitle">Drug safety and adverse event reporting</p>
+<div id="pv-items"></div>
+</section>
+
+<section class="note">
+<strong>Important:</strong> This is an educational checklist. It is not an official regulatory approval or inspection form. Always verify current requirements with CDSCO, US FDA, EMA and applicable ICH guidelines.
+</section>
+
+</main>
+
+<footer>
+<strong>PharmaRA – Regulatory Affairs Learning Hub</strong><br><br>
+LEARN | COMPLY | INNOVATE<br>
+Educational resource for pharmaceutical regulatory affairs.
+</footer>
+
+<script>
+const lists={
+"gmp-items":[
+"GMP principles and requirements",
+"Personnel training and responsibilities",
+"Premises and equipment qualification",
+"Documentation and data integrity",
+"Deviation management and CAPA",
+"Change control procedures",
+"Internal audits and quality review",
+"Product complaints and recalls"
+],
+"dossier-items":[
+"Module 1 – Regional administrative information",
+"Module 2 – CTD summaries",
+"Module 3 – Quality documentation",
+"Module 4 – Nonclinical study reports",
+"Module 5 – Clinical study reports",
+"Verify document version and sequence",
+"Check hyperlinks and bookmarks",
+"Perform technical validation before submission"
+],
+"pv-items":[
+"Adverse event collection and documentation",
+"Serious adverse event assessment",
+"Causality assessment",
+"Expectedness assessment",
+"Periodic safety reporting",
+"Signal detection and evaluation",
+"Risk management and safety communication",
+"Maintain pharmacovigilance records"
+]
+};
+
+function buildLists(){
+Object.keys(lists).forEach(id=>{
+const container=document.getElementById(id);
+lists[id].forEach((topic,index)=>{
+const row=document.createElement("div");
+row.className="item";
+const checkbox=document.createElement("input");
+checkbox.type="checkbox";
+checkbox.id=id+"-"+index;
+checkbox.addEventListener("change",update);
+const label=document.createElement("label");
+label.htmlFor=checkbox.id;
+label.textContent=topic;
+row.appendChild(checkbox);
+row.appendChild(label);
+container.appendChild(row);
+});
+});
+update();
+}
+
+function update(){
+const boxes=[...document.querySelectorAll('.item input')];
+const done=boxes.filter(x=>x.checked).length;
+const total=boxes.length;
+document.getElementById('total').textContent=total;
+document.getElementById('done').textContent=done;
+document.getElementById('remaining').textContent=total-done;
+document.getElementById('percent').textContent=Math.round(done/total*100)+'%';
+document.getElementById('fill').style.width=(done/total*100)+'%';
+}
+
+function resetAll(){
+document.querySelectorAll('.item input').forEach(x=>x.checked=false);
+update();
+}
+
+function filterItems(){
+const query=document.getElementById('search').value.toLowerCase();
+document.querySelectorAll('.item').forEach(row=>{
+row.style.display=row.textContent.toLowerCase().includes(query)?'flex':'none';
+});
+}
+
+buildLists();
+</script>
+
+</body>
+</html>
